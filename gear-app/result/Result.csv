@@ -1,0 +1,15 @@
+Property,Value,Unit
+Module,1.0,mm
+Teeth,20.0,
+Pressure angle,20.0,deg
+Offset factor,0.0,
+Backlash factor,0.0,
+Addendum factor,1.0,
+Dedendum factor,1.25,
+Hob edge radius factor,0.2,
+Tooth edge radius factor,0.1,
+Base circle diameter,18.79385241571817,mm
+Pitch circle diameter,20.0,mm
+Offset circle diameter,20.0,mm
+Root circle diameter,17.5,mm
+Outer circle diameter,22.0,mm
